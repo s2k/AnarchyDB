@@ -17,7 +17,7 @@ Why 'Anarchy'?
 ## Dependencies
 
 You'll need a current (enough) version of Ruby.
-At the time of this commit Ruby 4.0.6 will do.
+At the time of this commit Ruby 4.0.10 will do.
 
 ## Usage
 

@@ -1,26 +1,26 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    amazing_print (2.0.0)
+    amazing_print (3.0.0)
     base64 (0.3.0)
     logger (1.7.0)
     mustermann (3.1.1)
     rack (3.2.9)
-    rack-protection (4.2.1)
+    rack-protection (4.2.2)
       base64 (>= 0.1.0)
       logger (>= 1.6.0)
       rack (>= 3.0.0, < 4)
     rack-session (2.1.2)
       base64 (>= 0.1.0)
       rack (>= 3.0.0)
-    sinatra (4.2.1)
+    sinatra (4.2.2)
       logger (>= 1.6.0)
       mustermann (~> 3.0)
       rack (>= 3.0.0, < 4)
-      rack-protection (= 4.2.1)
+      rack-protection (= 4.2.2)
       rack-session (>= 2.0.0, < 3)
       tilt (~> 2.0)
-    tilt (2.9.0)
+    tilt (2.10.0)
 
 PLATFORMS
   ruby
@@ -31,7 +31,7 @@ DEPENDENCIES
   sinatra
 
 RUBY VERSION
-  ruby 4.0.6
+  ruby 4.0.10
 
 BUNDLED WITH
-  4.0.20
+  4.1.1
